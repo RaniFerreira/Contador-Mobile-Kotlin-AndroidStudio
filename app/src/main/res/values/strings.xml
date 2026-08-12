@@ -1,4 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="app_name">MyCont</string>
+    <string name="textViewContador">0</string>
+    <string name="btnAumentar">Aumentar</string>
+    <string name="btnResetar">Resetar</string>
+    <string name="btnDiminuir">Diminuir</string>
 </resources>
